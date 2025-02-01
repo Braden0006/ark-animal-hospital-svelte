@@ -1,0 +1,26 @@
+<main>
+	<section class="@container w-90vw mx-auto py-12">
+		<h1 class="text-4xl font-bold mb-6"><span>Veterinary</span><br /> Hospital in Wyoming</h1>
+		<p class="leading-6">
+			For over thirty years Ark Animal Hospital, under Dr. James Thies, has provided quality
+			medicine and compassionate care for our community. Now Dr. Scott Thorne, obtaining ownership
+			in 2022, brings over twenty years of experience to the hospital. Dr. Thorne and his staff
+			continue to provide a high level of compassionate care for our community.
+		</p>
+		<br />
+		<p class="leading-6">
+			We offer a wide range of services for canine and feline patients including routine vaccines,
+			surgeries, dentals, critical care, and emergency services.
+		</p>
+		<div class="mt-4 flex gap-2 mb-12">
+			<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg">Existing Client</button>
+			<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg">New Client</button>
+		</div>
+
+		<enhanced:img
+			src="$lib/assets/landing-page-pic.webp"
+			alt="Laning page image of the front of a business building"
+			class="rounded-3xl"
+		/>
+	</section>
+</main>
