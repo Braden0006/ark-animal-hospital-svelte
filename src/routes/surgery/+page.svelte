@@ -1,5 +1,5 @@
 <main
-	class="bg-[url($lib/assets/wellness-checkup-photo.webp)] h-dvh w-dvw bg-no-repeat bg-center bg-cover overflow-auto"
+	class="bg-[url($lib/assets/veterinary-surgery.webp)] h-dvh w-dvw bg-no-repeat bg-center bg-cover overflow-auto"
 >
 	<div class="fixed h-[inherit] w-[inherit] bg-black opacity-80"></div>
 	<div class="@container w-90vw mx-auto relative pt-4 pb-8 z-10">
