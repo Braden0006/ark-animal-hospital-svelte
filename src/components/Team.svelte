@@ -25,7 +25,7 @@
 
 			<div class="flex flex-col items-center">
 				<enhanced:img
-					src="$lib/assets/sammie-ark-pic.webp"
+					src="$lib/assets/andrew-ark-pic.webp"
 					alt="Portrait photo of a woman smiling"
 					class="h-36 w-36 object-cover rounded-full"
 				/>
@@ -35,7 +35,7 @@
 
 			<div class="flex flex-col items-center">
 				<enhanced:img
-					src="$lib/assets/sammie-ark-pic.webp"
+					src="$lib/assets/Allison-Ark-photo.webp"
 					alt="Portrait photo of a woman smiling"
 					class="h-36 w-36 object-cover rounded-full"
 				/>
@@ -45,7 +45,7 @@
 
 			<div class="flex flex-col items-center">
 				<enhanced:img
-					src="$lib/assets/sammie-ark-pic.webp"
+					src="$lib/assets/rachael-ark-pic-2.webp"
 					alt="Portrait photo of a woman smiling"
 					class="h-36 w-36 object-cover rounded-full"
 				/>
@@ -55,7 +55,7 @@
 
 			<div class="flex flex-col items-center">
 				<enhanced:img
-					src="$lib/assets/sammie-ark-pic.webp"
+					src="$lib/assets/preston-ark-pic-2.webp"
 					alt="Portrait photo of a woman smiling"
 					class="h-36 w-36 object-cover rounded-full"
 				/>
@@ -65,7 +65,7 @@
 
 			<div class="flex flex-col items-center">
 				<enhanced:img
-					src="$lib/assets/sammie-ark-pic.webp"
+					src="$lib/assets/christine-ark-pic.webp"
 					alt="Portrait photo of a woman smiling"
 					class="h-36 w-36 object-cover rounded-full"
 				/>
