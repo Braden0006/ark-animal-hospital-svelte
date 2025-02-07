@@ -21,7 +21,9 @@
 				2000, earning his Doctor of Veterinary Medicine from the College of Veterinary Medicine and
 				Biomedical Sciences at Colorado State University in May 2004.
 			</p>
-			<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg">Read full bio</button>
+			<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg"
+				><a href="/doctor-biography-page">Read full bio</a>
+			</button>
 		</div>
 	</div>
 </section>
