@@ -1,6 +1,6 @@
 <main>
 	<div class="@container w-90vw mx-auto relative pt-4 pb-8 z-10">
-		<a href="/">
+		<a href="/" aria-label="Go back to home page">
 			<svg
 				class="h-16 w-16 ml-[-12px]"
 				width="85"

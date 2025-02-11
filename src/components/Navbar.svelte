@@ -49,19 +49,19 @@
 	>
 		<div class="w-90vw mx-auto text-white flex flex-col gap-6 font-bold text-2xl">
 			<h3 id="services-link">
-				<a href="#services">Services</a>
+				<a href="#services" on:click={toggleMenu}>Services</a>
 			</h3>
 			<h3 id="about-link">
-				<a href="#about">About</a>
+				<a href="#about" on:click={toggleMenu}>About</a>
 			</h3>
 			<h3 id="finance-link">
-				<a href="#finance">Finance Options</a>
+				<a href="#finance" on:click={toggleMenu}>Finance Options</a>
 			</h3>
 			<h3 id="client-link">
 				<a href="https://arkanimalhospital.bluerabbitrx.com/">Blue Rabbit Rx</a>
 			</h3>
 			<h3 id="contact-link">
-				<a href="contact_us.html">Contact Us</a>
+				<a href="/contact-us" on:click={toggleMenu}>Contact Us</a>
 			</h3>
 		</div>
 	</div>

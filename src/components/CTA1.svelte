@@ -1,4 +1,4 @@
-<section class="bg-dark-grey h-[70vh] flex flex-col justify-center">
+<section class="bg-dark-grey h-[70vh] flex flex-col justify-center" id="finance">
 	<div class="@container w-90vw mx-auto py-12">
 		<h2 class="font-bold text-[2rem] mb-10 text-white">Need help paying a bill?</h2>
 		<p class="leading-7 text-white">

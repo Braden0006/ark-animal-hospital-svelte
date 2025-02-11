@@ -1,4 +1,4 @@
-<section>
+<section id="about">
 	<div class="@container w-90vw mx-auto py-12">
 		<enhanced:img
 			src="$lib/assets/ark-about-page.webp"
