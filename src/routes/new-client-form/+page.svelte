@@ -1,25 +1,27 @@
 <main class="new_client_container">
 	<div class="@container w-90vw mx-auto pt-4 pb-8">
-		<a href="/" aria-label="Go back to home page">
-			<svg
-				class="h-16 w-16 ml-[-12px] mb-8"
-				width="85"
-				height="73"
-				viewBox="0 0 103 91"
-				fill="none"
-				xmlns="http://www.w3.org/2000/svg"
-			>
-				<g opacity="0.6">
-					<path
-						d="M21.4585 45.5H81.5418M21.4585 45.5L38.6252 30.3333M21.4585 45.5L38.6252 60.6666"
-						stroke="black"
-						stroke-width="2"
-						stroke-linecap="round"
-						stroke-linejoin="round"
-					/>
-				</g>
-			</svg>
-		</a>
+		<div>
+			<a href="/" aria-label="Go back to home page">
+				<svg
+					class="h-16 w-16 ml-[-12px] mb-8"
+					width="85"
+					height="73"
+					viewBox="0 0 103 91"
+					fill="none"
+					xmlns="http://www.w3.org/2000/svg"
+				>
+					<g opacity="0.6">
+						<path
+							d="M21.4585 45.5H81.5418M21.4585 45.5L38.6252 30.3333M21.4585 45.5L38.6252 60.6666"
+							stroke="black"
+							stroke-width="2"
+							stroke-linecap="round"
+							stroke-linejoin="round"
+						/>
+					</g>
+				</svg>
+			</a>
+		</div>
 
 		<div class="new_client_heading_text">
 			<h1 class="text-[2rem] text-center font-bold leading-9">Welcome to Ark Animal Hospital</h1>
@@ -29,7 +31,7 @@
 			<h2 class="font-bold my-12 text-2xl">Client Information</h2>
 
 			<form class="new_client_form" method="POST">
-				<div class="flex flex-col gap-4 mb-16">
+				<div class="flex flex-col gap-4 mb-16 lg:flex-row">
 					<div class="flex items-center">
 						<label class="leading-5" for="first_ame">First Name</label>
 						<input
@@ -64,7 +66,7 @@
 					</div>
 				</div>
 
-				<div class="flex flex-col gap-4 mb-16">
+				<div class="flex flex-col gap-4 mb-16 lg:flex-row">
 					<div class="flex items-center">
 						<label class="new_client_label" for="spouse_first_name">Spouse's Name</label>
 						<input
@@ -96,7 +98,7 @@
 					</div>
 				</div>
 
-				<div class="flex flex-col gap-4 mb-16">
+				<div class="flex flex-col gap-4 mb-16 lg:flex-row">
 					<label class="new_client_label" for="physical_address">Physical Address</label>
 					<input
 						type="text"
@@ -107,7 +109,7 @@
 					/>
 				</div>
 
-				<div class="flex flex-col gap-4 mb-16">
+				<div class="flex flex-col gap-4 mb-16 lg:flex-row">
 					<div class="flex items-center">
 						<label class="new_client_label" for="city">City</label>
 						<input
@@ -142,25 +144,27 @@
 					</div>
 				</div>
 
-				<div class="flex flex-col gap-4 mb-16">
-					<h3>Is your Mailing address the same as your Physical address?</h3>
+				<div class="flex flex-col gap-4 mb-16 lg:flex-row lg:items-center">
+					<h3 class="font-bold lg:text-lg">
+						Is your Mailing address the same as your Physical address?
+					</h3>
 
-					<div class="new_client_radio_container">
-						<div class="new_client_input_radio">
+					<div class="new_client_radio_container lg:flex lg:gap-4">
+						<div class="new_client_input_radio lg:flex lg:flex-col">
 							<label class="new_client_label" for="mailing_address_yes">Yes</label>
 							<input type="radio" id="mailing_address_yes" name="yes-no" value="Yes" />
 						</div>
 
-						<div class="new_client_input_radio">
+						<div class="new_client_input_radio lg:flex lg:flex-col">
 							<label class="new_client_label" for="mailing_address_no">No</label>
 							<input type="radio" id="mailing_address_no" name="yes-no" value="No" />
 						</div>
 					</div>
 				</div>
 
-				<h3>If No, please list mailing address below</h3>
+				<h3 class="font-bold mb-4 lg:text-lg">If No, please list mailing address below</h3>
 
-				<div class="flex flex-col gap-4 mb-16">
+				<div class="flex flex-col gap-4 mb-16 lg:flex-row">
 					<div class="flex items-center">
 						<label class="new_client_label" for="mailing_address-2">Mailing Address</label>
 						<input
@@ -202,7 +206,7 @@
 					</div>
 				</div>
 
-				<div class="flex flex-col gap-4 mb-16">
+				<div class="flex flex-col gap-4 mb-16 lg:flex-row">
 					<div class="flex items-center">
 						<label class="new_client_label" for="phone">Phone</label>
 						<input
@@ -236,7 +240,7 @@
 					</div>
 				</div>
 
-				<div class="flex flex-col gap-4 mb-16">
+				<div class="flex flex-col gap-4 mb-16 lg:flex-row">
 					<div class="flex items-center">
 						<label class="new_client_label" for="email">Email</label>
 						<input
@@ -270,8 +274,8 @@
 					</div>
 				</div>
 
-				<div class="flex flex-col gap-4 mb-16">
-					<label class="new_client_label" for="referral">How did you hear about us?</label>
+				<div class="flex flex-col gap-4 mb-16 lg:flex-row">
+					<label for="referral">How did you hear about us?</label>
 					<input
 						type="text"
 						id="referral"
@@ -281,8 +285,8 @@
 				</div>
 
 				<h2 class="font-bold my-12 text-2xl">Pet Information</h2>
-				<div class="mb-16">
-					<div class="flex flex-col gap-4 mb-4">
+				<div class="mb-16 lg:mb-24">
+					<div class="flex flex-col gap-4 mb-4 lg:flex-row">
 						<div class="flex items-center">
 							<label class="new_client_label" for="pet_name">Name</label>
 							<input
@@ -363,8 +367,8 @@
 					</div>
 				</div>
 
-				<div class="mb-16">
-					<div class="flex flex-col gap-4 mb-4">
+				<div class="mb-16 lg:mb-24">
+					<div class="flex flex-col gap-4 mb-4 lg:flex-row">
 						<div class="flex items-center">
 							<label class="new_client_label" for="pet_name2">Name</label>
 							<input
@@ -440,8 +444,8 @@
 					</div>
 				</div>
 
-				<div class="mb-16">
-					<div class="flex flex-col gap-4 mb-4">
+				<div class="mb-16 lg:mb-24">
+					<div class="flex flex-col gap-4 mb-4 lg:flex-row">
 						<div class="flex items-center">
 							<label class="new_client_label" for="pet_name3">Name</label>
 							<input
@@ -517,8 +521,8 @@
 					</div>
 				</div>
 
-				<div class="mb-16">
-					<div class="flex flex-col gap-4 mb-4">
+				<div class="mb-16 lg:mb-16">
+					<div class="flex flex-col gap-4 mb-4 lg:flex-row">
 						<div class="flex items-center">
 							<label class="new_client_label" for="pet_name4">Name</label>
 							<input
