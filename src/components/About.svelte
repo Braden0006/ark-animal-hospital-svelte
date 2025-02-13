@@ -1,12 +1,12 @@
-<section id="about">
-	<div class="@container w-90vw mx-auto py-12">
+<section class="lg:h-dvh lg:flex lg:items-center" id="about">
+	<div class="@container w-90vw mx-auto py-12 lg:flex lg:gap-16">
 		<enhanced:img
 			src="$lib/assets/ark-about-page.webp"
 			alt="The front of the outside of a business building"
 			class="rounded-3xl mb-6"
 		/>
 
-		<div>
+		<div class="lg:flex lg:flex-col lg:justify-center">
 			<h2 class="text-[2rem] mb-8 font-bold">About us</h2>
 			<p class="leading-7">
 				At Ark Animal Hospital we work to provide compassionate, high quality veterinary medicine
