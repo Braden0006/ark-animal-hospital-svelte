@@ -1,5 +1,5 @@
 <script>
-	export let form;
+	let { form } = $props();
 </script>
 
 <main>
@@ -25,6 +25,13 @@
 			</svg>
 		</a>
 
+		{#if form?.success}
+			<p class="my-8 text-2xl text-green-500 font-bold text-center">{form.success}</p>
+		{/if}
+		{#if form?.message}
+			<p class="my-8 text-2xl text-red-500 font-bold text-center">{form.message}</p>
+		{/if}
+
 		<div class="lg:flex lg:flex-row-reverse">
 			<div class="w-[100%]">
 				<iframe
@@ -40,6 +47,7 @@
 			</div>
 			<div class="mt-16 bg-[#dee0e3] p-8 lg:mt-0 lg:w-full">
 				<h2 class="text-2xl mb-12">Contact Us</h2>
+
 				<form class="flex flex-col items-baseline" id="contact-form" method="POST">
 					<label for="name" class="mb-[0.25rem]"> Name </label>
 					<input
@@ -76,7 +84,6 @@
 					<button type="submit" class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg"
 						>Submit</button
 					>
-					<p>{form?.success || ''}</p>
 				</form>
 			</div>
 		</div>
