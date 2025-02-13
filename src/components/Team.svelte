@@ -46,7 +46,7 @@
 
 <section>
 	<div class="@container w-90vw mx-auto py-12">
-		<h2 class="text-[2rem] font-bold mb-4">Our Team</h2>
+		<h2 class="text-[2rem] font-bold mb-8">Our Team</h2>
 
 		<div
 			class={modalSammieActive ||
@@ -56,8 +56,8 @@
 			modalPrestonActive ||
 			modalRachaelActive ||
 			modalChristineActive
-				? 'h-dvh w-dvh bg-dark-grey fixed opacity-[0.75] left-0 top-0'
-				: 'h-dvh w-dvh bg-dark-grey fixed opacity-[0.75] left-0 top-0 hidden'}
+				? 'h-dvh w-dvw bg-dark-grey fixed opacity-[0.75] left-0 top-0'
+				: 'h-dvh w-dvw bg-dark-grey fixed opacity-[0.75] left-0 top-0 hidden'}
 		></div>
 
 		<div class="flex flex-col items-center gap-12">

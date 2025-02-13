@@ -14,7 +14,9 @@
 		</p>
 		<div class="mt-4 flex gap-2 mb-12">
 			<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg">Existing Client</button>
-			<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg">New Client</button>
+			<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg"
+				><a href="/new-client-form">New Client</a></button
+			>
 		</div>
 
 		<enhanced:img

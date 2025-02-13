@@ -6,10 +6,9 @@ export const actions = {
 		try {
 			const formData = await request.formData();
 			const name = formData.get('name');
-			const email = formData.get('email');
 			const subject = formData.get('subject');
+			const email = formData.get('email');
 			const body = formData.get('body');
-			console.log(body);
 			let html = `<h2>You have a new email from your contact form from ${name}!</h2><pre>Please reply to: ${email}</pre><pre>${body}</pre><br />`;
 
 			const message = {
