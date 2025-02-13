@@ -19,7 +19,7 @@
 						Existing Client
 					</button>
 				</a>
-				<a href="/new-client-form">
+				<a href="#new-client">
 					<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg cursor-pointer"
 						>New Client</button
 					></a

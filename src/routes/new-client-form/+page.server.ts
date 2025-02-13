@@ -1,3 +1,4 @@
+import { fail } from '@sveltejs/kit';
 import transporter from '$lib/emailServer.server';
 import { SMTP_USERNAME, EMAIL } from '$env/static/private';
 
@@ -42,8 +43,16 @@ export const actions = {
 			let clientInfo = '<h2>Client Information:</h2>';
 			for (const [label, key] of fields) {
 				const value = formData.get(key);
+				const valueLength: number = value.length;
+
 				if (value) {
-					clientInfo += `<p><strong>${label}:</strong> ${value}</p>`;
+					if (valueLength < 15) {
+						clientInfo += `<p><strong>${label}:</strong> ${value}</p>`;
+					} else {
+						return fail(400, {
+							message: `"${label}" input length cannot be more than 15 characters long`
+						});
+					}
 				}
 			}
 
@@ -51,17 +60,35 @@ export const actions = {
 			let petInfo = '<h2>Pet Information:</h2>';
 			for (let i = 1; i <= 4; i++) {
 				const petName = formData.get(`pet_name${i === 1 ? '' : i}`);
+				const petNameLength: number = petName.length;
+				const petAgeLength: number = formData.get('pet_age').length;
+				const petSpeciesLength: number = formData.get('species').length;
+				const petBreedLength: number = formData.get('breed').length;
+				const petColor: number = formData.get('pet_color').length;
+
 				if (petName) {
-					petInfo += `
-						<p><strong>Pet ${i} Name:</strong> ${petName}</p>
-						<p><strong>Age:</strong> ${formData.get(`pet_age${i === 1 ? '' : i}`)}</p>
-						<p><strong>Species:</strong> ${formData.get(`species${i === 1 ? '' : i}`)}</p>
-						<p><strong>Breed:</strong> ${formData.get(`breed${i === 1 ? '' : i}`)}</p>
-						<p><strong>Color:</strong> ${formData.get(`pet_color${i === 1 ? '' : i}`)}</p>
-						<p><strong>Gender:</strong> ${formData.get(`male-female${i === 1 ? '' : i}`)}</p>
-						<p><strong>Spayed/Neutered:</strong> ${formData.get(`spayed-neutered${i === 1 ? '' : i}`)}</p>
-						<br>
-					`;
+					if (
+						petNameLength < 10 &&
+						petAgeLength < 10 &&
+						petSpeciesLength < 10 &&
+						petBreedLength < 10 &&
+						petColor < 10
+					) {
+						petInfo += `
+											<p><strong>Pet ${i} Name:</strong> ${petName}</p>
+											<p><strong>Age:</strong> ${formData.get(`pet_age${i === 1 ? '' : i}`)}</p>
+											<p><strong>Species:</strong> ${formData.get(`species${i === 1 ? '' : i}`)}</p>
+											<p><strong>Breed:</strong> ${formData.get(`breed${i === 1 ? '' : i}`)}</p>
+											<p><strong>Color:</strong> ${formData.get(`pet_color${i === 1 ? '' : i}`)}</p>
+											<p><strong>Gender:</strong> ${formData.get(`male-female${i === 1 ? '' : i}`)}</p>
+											<p><strong>Spayed/Neutered:</strong> ${formData.get(`spayed-neutered${i === 1 ? '' : i}`)}</p>
+											<br>
+										`;
+					} else {
+						return fail(400, { message: 'Pet input length too long' });
+					}
+				} else {
+					return fail(400, { message: 'You must enter at least one pet ' });
 				}
 			}
 
@@ -92,7 +119,7 @@ export const actions = {
 			await sendEmail(message);
 
 			return {
-				success: 'Email is sent'
+				success: 'Form sent, thank you! We will get back to you shortly!'
 			};
 		} catch (error) {
 			console.error(error);

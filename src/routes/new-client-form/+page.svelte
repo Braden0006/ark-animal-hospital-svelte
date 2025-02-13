@@ -1,3 +1,7 @@
+<script>
+	let { form } = $props();
+</script>
+
 <main class="new_client_container">
 	<div class="@container w-90vw mx-auto pt-4 pb-8">
 		<div>
@@ -27,6 +31,14 @@
 			<h1 class="text-[2rem] text-center font-bold leading-9">Welcome to Ark Animal Hospital</h1>
 		</div>
 
+		{#if form?.success}
+			<p class="my-8 text-2xl text-green-500 font-bold text-center">{form.success}</p>
+		{/if}
+
+		{#if form?.message}
+			<p class="my-8 text-2xl text-red-500 font-bold text-center">{form.message}</p>
+		{/if}
+
 		<div class="new_client_form_container">
 			<h2 class="font-bold my-12 text-2xl">Client Information</h2>
 
@@ -38,6 +50,7 @@
 							type="text"
 							id="first_name"
 							name="first_name"
+							value={form?.first_name ?? ''}
 							required
 							class="w-full border-b-[1px] border-b-black outline-none"
 						/>

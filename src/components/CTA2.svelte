@@ -1,4 +1,4 @@
-<section class="h-[70vh] flex flex-col justify-center">
+<section class="h-[70vh] flex flex-col justify-center" id="new-client">
 	<div class="@container w-90vw mx-auto py-12">
 		<h2 class="font-bold text-[2rem] mb-10 leading-10">Never been a client of ours before?</h2>
 		<p class="leading-7">
@@ -13,9 +13,12 @@
 					>Download Form</button
 				>
 			</a>
-			<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg cursor-pointer"
-				>Website Form</button
-			>
+
+			<a href="/new-client-form">
+				<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg cursor-pointer"
+					>Website Form</button
+				>
+			</a>
 		</div>
 	</div>
 </section>
