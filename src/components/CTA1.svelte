@@ -7,8 +7,12 @@
 		</p>
 
 		<div class="mt-4 flex gap-2">
-			<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg">CareCredit</button>
-			<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg">Scratchpay</button>
+			<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg cursor-pointer"
+				>CareCredit</button
+			>
+			<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg cursor-pointer"
+				>Scratchpay</button
+			>
 		</div>
 	</div>
 </section>

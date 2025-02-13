@@ -8,8 +8,14 @@
 		</p>
 
 		<div class="mt-4 flex gap-2">
-			<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg">Download Form</button>
-			<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg">Website Form</button>
+			<a href="$lib/downloadable/Ark%20Animal%20Hospita%20-%20New%20Client.docx" download>
+				<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg cursor-pointer"
+					>Download Form</button
+				>
+			</a>
+			<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg cursor-pointer"
+				>Website Form</button
+			>
 		</div>
 	</div>
 </section>

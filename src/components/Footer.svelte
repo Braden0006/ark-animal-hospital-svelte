@@ -8,11 +8,17 @@
 					class="h-10 w-10 rounded-full"
 				/>
 
-				<a href="https://www.facebook.com/ArkAnimalHopsitalCasperWyoming/">
+				<a
+					href="https://www.facebook.com/ArkAnimalHopsitalCasperWyoming/"
+					aria-label="Button that directs you to the Ark Animal Hospital Facebook page"
+				>
 					<enhanced:img src="$lib/assets/facebook.webp" alt="Facebook logo" class="h-6 w-6" />
 				</a>
 
-				<a href="https://arkanimalhospital.bluerabbitrx.com/">
+				<a
+					href="https://arkanimalhospital.bluerabbitrx.com/"
+					aria-label="Button that directs you to the Blue Rabbit Rx website"
+				>
 					<enhanced:img
 						src="$lib/assets/blue-rabbit-logo.webp"
 						alt="Logo of a blue rabbit"
@@ -21,7 +27,7 @@
 				</a>
 			</div>
 
-			<div class="text-[0.6rem] flex flex-col gap-1">
+			<div class="text-[0.6rem] flex flex-col gap-1 lg:text-xs">
 				<p>Friday: 7:30am-5:30pm</p>
 				<p>Saturday: Closed</p>
 				<p>Sunday: Closed</p>
@@ -32,7 +38,7 @@
 			</div>
 		</div>
 
-		<div class="text-[0.6rem] flex flex-col justify-between">
+		<div class="text-[0.6rem] flex flex-col justify-between lg:text-xs">
 			<p>4171 Swingle Road <br /> Casper, WY 82604</p>
 			<p>arkahcasper@gmail.com</p>
 

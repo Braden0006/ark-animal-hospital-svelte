@@ -25,7 +25,7 @@
 			</svg>
 		</a>
 
-		<div>
+		<div class="lg:flex lg:flex-row-reverse">
 			<div class="w-[100%]">
 				<iframe
 					src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d11708.156567105296!2d-106.3807506!3d42.8086589!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8760a4efde9b9ee1%3A0x5c643097cdb7da3a!2sArk%20Animal%20Hospital!5e0!3m2!1sen!2sus!4v1732300395834!5m2!1sen!2sus"
@@ -34,11 +34,11 @@
 					style="border:0;"
 					loading="lazy"
 					referrerpolicy="no-referrer-when-downgrade"
-					class="w-full"
+					class="w-full lg:h-full"
 					title="Google map of Ark Animal Hospital"
 				></iframe>
 			</div>
-			<div class="mt-16 bg-[#dee0e3] p-8">
+			<div class="mt-16 bg-[#dee0e3] p-8 lg:mt-0 lg:w-full">
 				<h2 class="text-2xl mb-12">Contact Us</h2>
 				<form class="flex flex-col items-baseline" id="contact-form" method="POST">
 					<label for="name" class="mb-[0.25rem]"> Name </label>
@@ -81,7 +81,9 @@
 			</div>
 		</div>
 	</div>
-	<div class="@container w-90vw mx-auto pt-4 pb-8 grid grid-cols-2 gap-12">
+	<div
+		class="@container w-90vw mx-auto pt-4 pb-8 grid grid-cols-2 gap-12 lg:flex lg:justify-around"
+	>
 		<div class="flex flex-col items-center">
 			<svg
 				class="h-12 w-12"

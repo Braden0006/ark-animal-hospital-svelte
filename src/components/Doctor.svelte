@@ -1,12 +1,12 @@
-<section>
-	<div class="@container w-90vw mx-auto py-12">
+<section class="lg:h-dvh lg:flex lg:items-center">
+	<div class="@container w-90vw mx-auto py-12 lg:flex lg:flex-row-reverse lg:gap-16">
 		<enhanced:img
 			src="$lib/assets/new-thorne-pic.webp"
 			alt="Portrait photo of a man"
-			class="rounded-3xl w-full h-[30rem] mb-6"
+			class="rounded-3xl w-full h-[30rem] mb-6 lg:w-[50rem]"
 		/>
 
-		<div>
+		<div class="lg:w-full">
 			<h2 class="text-[2rem] font-bold">Dr. Thorne</h2>
 			<p class="text-[0.8rem] mb-8">Veterinary Doctor</p>
 			<p class="leading-7 mb-4">
