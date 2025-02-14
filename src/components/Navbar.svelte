@@ -97,3 +97,26 @@
 		</div>
 	</div>
 </nav>
+
+<style>
+	.navbar_mobile_dropdown_show {
+		position: fixed;
+		height: 100%;
+		width: 100%;
+		background-color: #2d2d2d;
+		transition: all 0.4s ease-in-out;
+		padding: 9rem 2rem;
+		z-index: 1;
+		top: 0;
+	}
+
+	.navbar_mobile_dropdown_hidden {
+		position: fixed;
+		height: 100%;
+		width: 100%;
+		background-color: #2d2d2d;
+		transition: all 0.4s ease-in-out;
+		padding: 9rem 2rem;
+		top: -100%;
+	}
+</style>
