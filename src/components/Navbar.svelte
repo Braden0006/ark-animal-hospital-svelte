@@ -43,8 +43,8 @@
 
 	<div
 		class={menuActive
-			? 'fixed h-full w-full bg-dark-grey transition-all duration-[0.4s] ease-in-out top-0 py-24 px-8'
-			: 'fixed h-full w-full bg-dark-grey transition-all duration-[0.4s] ease-in-out top-[-100%]'}
+			? 'fixed min-h-[100vh] min-w-[100vw] bg-dark-grey transition-all duration-[0.4s] ease-in-out top-0 py-24 px-8'
+			: 'fixed min-h-[100vh] min-w-[100vw] bg-dark-grey transition-all duration-[0.4s] ease-in-out top-[-100%]'}
 		id="dropdown-menu"
 	>
 		<div class="w-90vw mx-auto text-white flex flex-col gap-6 font-bold text-2xl">
