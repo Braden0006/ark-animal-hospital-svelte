@@ -4,8 +4,14 @@
 		Experienced, compassionate surgical care for your pet’s health and safety
 	</p>
 	<div class="flex justify-between items-center">
-		<a href="/surgery">
-			<svg class="h-9" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+		<a href="/surgery" aria-label="Go back to home">
+			<svg
+				class="h-9"
+				aria-hidden="true"
+				viewBox="0 0 32 32"
+				fill="none"
+				xmlns="http://www.w3.org/2000/svg"
+			>
 				<path
 					d="M17.6667 21L22.6667 16M22.6667 16L17.6667 11M22.6667 16H9.33333M31 16C31 24.2843 24.2843 31 16 31C7.71573 31 1 24.2843 1 16C1 7.71573 7.71573 1 16 1C24.2843 1 31 7.71573 31 16Z"
 					stroke="white"

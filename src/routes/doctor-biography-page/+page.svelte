@@ -3,6 +3,7 @@
 		<a href="/" aria-label="Go back to home page">
 			<svg
 				class="h-16 w-16 ml-[-12px]"
+				aria-hidden="true"
 				width="85"
 				height="73"
 				viewBox="0 0 103 91"
