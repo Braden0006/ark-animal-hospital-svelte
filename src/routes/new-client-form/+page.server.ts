@@ -1,7 +1,7 @@
 import type { RequestEvent } from '@sveltejs/kit';
 import { fail } from '@sveltejs/kit';
 import transporter from '$lib/emailServer.server';
-import { SMTP_USERNAME, EMAIL } from '$env/static/private';
+import { SMTP_USERNAME, EMAIL, GOOGLE_SECRET_KEY, GOOGLE_SITE_KEY } from '$env/static/private';
 
 interface EmailMessage {
 	from: string;
@@ -9,6 +9,12 @@ interface EmailMessage {
 	subject: string;
 	text: string;
 	html: string;
+}
+
+export function load() {
+	return {
+		GOOGLE_SITE_KEY
+	}
 }
 
 export const actions = {
@@ -39,6 +45,30 @@ export const actions = {
 				['Employment Phone', 'phone-2'],
 				['Referral', 'referral']
 			];
+
+			const recaptchaResponse = formData.get('g-recaptcha-response');
+			
+			if (!recaptchaResponse) {
+				return fail(400, { message: 'Please complete the reCAPTCHA verification' });
+			}
+
+			const verificationURL = 'https://www.google.com/recaptcha/api/siteverify';
+			const response = await fetch(verificationURL, {
+				method: 'POST',
+				headers: {
+					'Content-Type': 'application/x-www-form-urlencoded',
+				},
+				body: new URLSearchParams({
+					secret: GOOGLE_SECRET_KEY,
+					response: recaptchaResponse.toString()
+				})
+			});
+
+			const verificationResult = await response.json();
+
+			if (!verificationResult.success) {
+				return fail(400, { message: 'reCAPTCHA verification failed' });
+			}
 
 			// Build client information section dynamically
 			let clientInfo = '<h2>Client Information:</h2>';

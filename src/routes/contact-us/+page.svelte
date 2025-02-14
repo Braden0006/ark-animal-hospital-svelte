@@ -1,5 +1,25 @@
 <script>
-	let { form } = $props();
+	export let form;
+	export let data;
+
+	import { onMount } from 'svelte';
+	import { enhance } from '$app/forms';
+
+	let recaptchaLoaded = false;
+
+  	onMount(() => {
+		// Load reCAPTCHA script
+		const script = document.createElement('script');
+		script.src = 'https://www.google.com/recaptcha/api.js';
+		script.async = true;
+		script.defer = true;
+		
+		script.onload = () => {
+		recaptchaLoaded = true;
+		};
+		
+		document.head.appendChild(script);
+	});
 </script>
 
 <main>
@@ -49,7 +69,7 @@
 			<div class="mt-16 bg-[#dee0e3] p-8 lg:mt-0 lg:w-full">
 				<h2 class="text-2xl mb-12">Contact Us</h2>
 
-				<form class="flex flex-col items-baseline" id="contact-form" method="POST">
+				<form class="flex flex-col items-baseline" id="contact-form" method="POST" use:enhance>
 					<label for="name" class="mb-[0.25rem]"> Name </label>
 					<input
 						name="name"
@@ -81,6 +101,10 @@
 						placeholder="Message"
 						class="border-none outline-none w-full p-[0.75rem] bg-white rounded-sm mb-6 h-48"
 					></textarea>
+
+					{#if recaptchaLoaded}
+						<div class="g-recaptcha checkbox" data-sitekey={data.GOOGLE_SITE_KEY}></div>
+					{/if}
 
 					<button type="submit" class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg"
 						>Submit</button
@@ -214,3 +238,9 @@
 		</div>
 	</div>
 </main>
+
+<style>
+	.checkbox {
+		margin-bottom: 1rem;
+	}
+</style>
