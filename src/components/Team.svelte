@@ -44,9 +44,9 @@
 	}
 </script>
 
-<section class="lg:h-dvh lg:flex lg:items-center">
-	<div class="@container w-90vw mx-auto py-12">
-		<h2 class="text-[2rem] font-bold mb-8">Our Team</h2>
+<section class="section-container">
+	<div class="content-container">
+		<h2 class="title">Our Team</h2>
 
 		<div
 			class={modalSammieActive ||
@@ -56,107 +56,204 @@
 			modalPrestonActive ||
 			modalRachaelActive ||
 			modalChristineActive
-				? 'h-dvh w-dvw bg-dark-grey fixed opacity-[0.75] left-0 top-0'
-				: 'h-dvh w-dvw bg-dark-grey fixed opacity-[0.75] left-0 top-0 hidden'}
+				? 'modal-background show'
+				: 'modal-background'}
 		></div>
 
-		<div class="flex flex-col gap-12 lg:gap-20">
-			<div class="flex flex-col gap-12 lg:flex-row">
-				<div class="flex flex-col items-center lg:w-[20%]">
+		<div class="modal-container">
+			<div class="modal-container-top-row">
+				<div class="modal">
 					<button on:click={toggleSammieModal} aria-label="Open sammies' modal">
 						<enhanced:img
 							src="$lib/assets/sammie-ark-pic.webp"
 							alt="Portrait photo of a woman smiling"
-							class="h-36 w-36 object-cover rounded-full"
+							class="modal-image"
 						/>
 					</button>
-					<h3 class="text-2xl font-bold mt-3">Sammie</h3>
-					<p class="text-[0.8rem] mt-1 text-center">Custodian and cheer bringer</p>
+					<h3 class="modal-title">Sammie</h3>
+					<p class="modal-description">Custodian and cheer bringer</p>
 				</div>
 				<SammieModal {modalSammieActive} {toggleSammieModal} />
 
-				<div class="flex flex-col items-center lg:w-[20%]">
+				<div class="modal">
 					<button on:click={toggleSamModal} aria-label="Open sams' modal">
 						<enhanced:img
 							src="$lib/assets/sam-ark-pic.webp"
 							alt="Portrait photo of a woman smiling with a dog"
-							class="h-36 w-36 object-cover rounded-full"
+							class="modal-image"
 						/>
 					</button>
-					<h3 class="text-2xl font-bold mt-3">Sam</h3>
-					<p class="text-[0.8rem] mt-1 text-center">Veterinary Assistant</p>
+					<h3 class="modal-title">Sam</h3>
+					<p class="modal-description">Veterinary Assistant</p>
 				</div>
 				<SamModal {modalSamActive} {toggleSamModal} />
 
-				<div class="flex flex-col items-center lg:w-[20%]">
+				<div class="modal">
 					<button on:click={toggleAndrewModal} aria-label="Open andrews' modal">
 						<enhanced:img
 							src="$lib/assets/andrew-ark-pic.webp"
 							alt="Portrait photo of a woman smiling"
-							class="h-36 w-36 object-cover rounded-full"
+							class="modal-image"
 						/>
 					</button>
-					<h3 class="text-2xl font-bold mt-3">Andrew</h3>
-					<p class="text-[0.8rem] mt-1 text-center">
-						Hospital Manager / Head Veterinary Technician
-					</p>
+					<h3 class="modal-title">Andrew</h3>
+					<p class="modal-description">Hospital Manager / Head Veterinary Technician</p>
 				</div>
 				<AndrewModal {modalAndrewActive} {toggleAndrewModal} />
 
-				<div class="flex flex-col items-center lg:w-[20%]">
+				<div class="modal">
 					<button on:click={toggleAllisonModal} aria-label="Open allisons' modal">
 						<enhanced:img
 							src="$lib/assets/Allison-Ark-photo.webp"
 							alt="Portrait photo of a woman smiling"
-							class="h-36 w-36 object-cover rounded-full"
+							class="modal-image"
 						/>
 					</button>
-					<h3 class="text-2xl font-bold mt-3">Allison</h3>
-					<p class="text-[0.8rem] mt-1 text-center">Receptionist and Veterinary Assistant</p>
+					<h3 class="modal-title">Allison</h3>
+					<p class="modal-description">Receptionist and Veterinary Assistant</p>
 				</div>
 				<AllisonModal {modalAllisonActive} {toggleAllisonModal} />
 			</div>
 
-			<div class="flex flex-col gap-12 lg:flex-row justify-center lg:gap-16">
-				<div class="flex flex-col items-center lg:w-[20%]">
+			<div class="modal-container-bottom-row">
+				<div class="modal">
 					<button on:click={toggleRachaelModal} aria-label="Open Rachaels' modal">
 						<enhanced:img
 							src="$lib/assets/rachael-ark-pic-2.webp"
 							alt="Portrait photo of a woman smiling"
-							class="h-36 w-36 object-cover rounded-full"
+							class="modal-image"
 						/>
 					</button>
-					<h3 class="text-2xl font-bold mt-3">Rachael</h3>
-					<p class="text-[0.8rem] mt-1 text-center">Receptionist and Veterinary Assistant</p>
+					<h3 class="modal-title">Rachael</h3>
+					<p class="modal-description">Receptionist and Veterinary Assistant</p>
 				</div>
 				<RachaelModal {modalRachaelActive} {toggleRachaelModal} />
 
-				<div class="flex flex-col items-center lg:w-[20%]">
+				<div class="modal">
 					<button on:click={togglePrestonModal} aria-label="Open prestons' modal">
 						<enhanced:img
 							src="$lib/assets/preston-ark-pic-2.webp"
 							alt="Portrait photo of a woman smiling"
-							class="h-36 w-36 object-cover rounded-full"
+							class="modal-image h-36 w-36 object-cover rounded-full"
 						/>
 					</button>
-					<h3 class="text-2xl font-bold mt-3">Preston</h3>
-					<p class="text-[0.8rem] mt-1 text-center">Veterinary Assistant</p>
+					<h3 class="modal-title">Preston</h3>
+					<p class="modal-description">Veterinary Assistant</p>
 				</div>
 				<PrestonModal {modalPrestonActive} {togglePrestonModal} />
 
-				<div class="flex flex-col items-center lg:w-[20%]">
+				<div class="modal">
 					<button on:click={toggleChristineModal} aria-label="Open christines' modal">
 						<enhanced:img
 							src="$lib/assets/christine-ark-pic.webp"
 							alt="Portrait photo of a woman smiling"
-							class="h-36 w-36 object-cover rounded-full"
+							class="modal-image"
 						/>
 					</button>
-					<h3 class="text-2xl font-bold mt-3">Christine</h3>
-					<p class="text-[0.8rem] mt-1 text-center">Business Manager and Co-Owner</p>
+					<h3 class="modal-title">Christine</h3>
+					<p class="modal-description">Business Manager and Co-Owner</p>
 				</div>
 				<ChristineModal {modalChristineActive} {toggleChristineModal} />
 			</div>
 		</div>
 	</div>
 </section>
+
+<style>
+	.content-container {
+		width: 90vw;
+		margin-right: auto;
+		margin-left: auto;
+		padding: 3rem 0;
+	}
+
+	.title {
+		font-size: 2rem;
+		font-weight: bold;
+		margin-bottom: 2rem;
+	}
+
+	.modal-background {
+		height: 100dvh;
+		width: 100dvw;
+		background-color: #2d2d2d;
+		opacity: 0.75;
+		position: fixed;
+		top: 0;
+		left: 0;
+		display: none;
+	}
+
+	.show {
+		display: block;
+	}
+
+	.modal-container {
+		display: flex;
+		flex-direction: column;
+		gap: 3rem;
+	}
+
+	.modal-container-top-row {
+		display: flex;
+		flex-direction: column;
+		gap: 3rem;
+	}
+
+	.modal-container-bottom-row {
+		display: flex;
+		flex-direction: column;
+		gap: 3rem;
+	}
+
+	.modal {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.modal-image {
+		width: 9rem;
+		height: 9rem;
+		object-fit: cover;
+		border-radius: 100%;
+	}
+
+	.modal-title {
+		font-size: 1.5rem;
+		font-weight: bold;
+		margin-top: 0.75rem;
+	}
+
+	.modal-description {
+		font-size: 0.8rem;
+		margin-top: 0.25rem;
+		text-align: center;
+	}
+
+	@media (width >= 64rem) {
+		.section-container {
+			display: flex;
+			align-items: center;
+			height: 100dvh;
+		}
+
+		.modal-container {
+			gap: 5rem;
+		}
+
+		.modal-container-top-row {
+			flex-direction: row;
+		}
+
+		.modal-container-bottom-row {
+			flex-direction: row;
+			justify-content: center;
+			gap: 4rem;
+		}
+
+		.modal {
+			width: 20%;
+		}
+	}
+</style>
