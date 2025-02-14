@@ -25,7 +25,7 @@
 	</div>
 
 	<div
-		class={menuActive ? 'navbar_mobile_dropdown_show' : 'navbar_mobile_dropdown_hidden'}
+		class={menuActive ? 'navbar_mobile_dropdown_hidden show' : 'navbar_mobile_dropdown_hidden'}
 		id="dropdown-menu"
 	>
 		<div class="navbar-menu">
@@ -152,15 +152,8 @@
 		font-size: 1.5rem;
 	}
 
-	.navbar_mobile_dropdown_show {
-		position: fixed;
-		height: 100%;
-		width: 100%;
-		background-color: #2d2d2d;
-		transition: all 0.4s ease-in-out;
-		padding: 9rem 2rem;
-		z-index: 1;
-		top: 0;
+	.show {
+		top: 0 !important;
 	}
 
 	.navbar_mobile_dropdown_hidden {
