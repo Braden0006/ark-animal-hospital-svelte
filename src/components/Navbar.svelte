@@ -17,11 +17,13 @@
 			<p class="navbar-logo-text">INDEPENDENTLY OWNED AND OPERATED</p>
 		</div>
 
-		<div class="navbar-button" on:click={toggleMenu}>
-			<div class={menuActive ? 'navbar-button-bar bar1' : 'navbar-button-bar'}></div>
-			<div class={menuActive ? 'navbar-button-bar bar2' : 'navbar-button-bar'}></div>
-			<div class={menuActive ? 'navbar-button-bar bar3' : 'navbar-button-bar'}></div>
-		</div>
+		<button on:click={toggleMenu} aria-label="Toggle menu">
+			<div class="navbar-button">
+				<div class={menuActive ? 'navbar-button-bar bar1' : 'navbar-button-bar'} id="bar1"></div>
+				<div class={menuActive ? 'navbar-button-bar bar2' : 'navbar-button-bar'}></div>
+				<div class={menuActive ? 'navbar-button-bar bar3' : 'navbar-button-bar'} id="bar3"></div>
+			</div>
+		</button>
 	</div>
 
 	<div
@@ -125,8 +127,16 @@
 		transition: all 0.4s ease-in-out;
 	}
 
-	.bar1 {
+	#bar1 {
 		transform: translateY(8px);
+	}
+
+	#bar3 {
+		transform: translateY(-8px);
+	}
+
+	.bar1 {
+		transform: translateY(0px) !important;
 		rotate: 45deg;
 	}
 
@@ -136,7 +146,7 @@
 	}
 
 	.bar3 {
-		transform: translateY(-8px);
+		transform: translateY(0px) !important;
 		rotate: -45deg;
 	}
 
