@@ -1,16 +1,25 @@
+import type { RequestEvent } from '@sveltejs/kit';
 import transporter from '$lib/emailServer.server';
 import { fail } from '@sveltejs/kit';
 import { SMTP_USERNAME, EMAIL } from '$env/static/private';
 
+interface EmailMessage {
+	from: string;
+	to: string;
+	subject: string;
+	text: string;
+	html: string;
+}
+
 export const actions = {
-	default: async ({ request }) => {
+	default: async ({ request }: RequestEvent) => {
 		try {
 			const formData = await request.formData();
 			const name = formData.get('name');
 			const subject = formData.get('subject');
 			const email = formData.get('email');
 			const body = formData.get('body');
-			let html = `<h2>You have a new email from your contact form from ${name}!</h2><pre>Please reply to: ${email}</pre><pre>${body}</pre><br />`;
+			const html = `<h2>You have a new email from your contact form from ${name}!</h2><pre>Please reply to: ${email}</pre><pre>${body}</pre><br />`;
 
 			if (!name || !subject || !email || !body) {
 				return fail(400, { message: 'All input fields have to be filled out' });
@@ -37,7 +46,7 @@ export const actions = {
 					html: html
 				};
 
-				const sendEmail = async (message) => {
+				const sendEmail = async (message: EmailMessage) => {
 					await new Promise((resolve, reject) => {
 						transporter.sendMail(message, (err, info) => {
 							if (err) {

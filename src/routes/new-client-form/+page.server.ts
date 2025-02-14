@@ -1,3 +1,4 @@
+import type { RequestEvent } from '@sveltejs/kit';
 import { fail } from '@sveltejs/kit';
 import transporter from '$lib/emailServer.server';
 import { SMTP_USERNAME, EMAIL } from '$env/static/private';
@@ -11,7 +12,7 @@ interface EmailMessage {
 }
 
 export const actions = {
-	default: async ({ request }) => {
+	default: async ({ request }: RequestEvent) => {
 		try {
 			const formData = await request.formData();
 			const fields = [
@@ -43,10 +44,9 @@ export const actions = {
 			let clientInfo = '<h2>Client Information:</h2>';
 			for (const [label, key] of fields) {
 				const value = formData.get(key);
-				const valueLength: number = value.length;
 
-				if (value) {
-					if (valueLength < 15) {
+				if (value && typeof value === 'string') {
+					if (value.length < 15) {
 						clientInfo += `<p><strong>${label}:</strong> ${value}</p>`;
 					} else {
 						return fail(400, {
@@ -58,37 +58,38 @@ export const actions = {
 
 			// Handle pet information
 			let petInfo = '<h2>Pet Information:</h2>';
-			for (let i = 1; i <= 4; i++) {
-				const petName = formData.get(`pet_name${i === 1 ? '' : i}`);
-				const petNameLength: number = petName.length;
-				const petAgeLength: number = formData.get('pet_age').length;
-				const petSpeciesLength: number = formData.get('species').length;
-				const petBreedLength: number = formData.get('breed').length;
-				const petColor: number = formData.get('pet_color').length;
+			const petFields = [
+				['First Pet Name', 'pet_name'],
+				['First Pet Age', 'pet_age'],
+				['First Pet Species', 'species'],
+				['First Pet Breed', 'breed'],
+				['First Pet Color', 'pet_color'],
+				['Second Pet Name', 'pet_name2'],
+				['Second Pet Age', 'pet_age2'],
+				['Second Pet Species', 'species2'],
+				['Second Pet Breed', 'breed2'],
+				['Second Pet Color', 'pet_color2'],
+				['Third Pet Name', 'pet_name3'],
+				['Third Pet Age', 'pet_age3'],
+				['Third Pet Species', 'species3'],
+				['Third Pet Breed', 'breed3'],
+				['Third Pet Color', 'pet_color3'],
+				['Fourth Pet Name', 'pet_name4'],
+				['Fourth Pet Age', 'pet_age4'],
+				['Fourth Pet Species', 'species4'],
+				['Fourth Pet Breed', 'breed4'],
+				['Fourth Pet Color', 'pet_color4']
+			];
 
-				if (petName) {
-					if (
-						petNameLength < 10 &&
-						petAgeLength < 10 &&
-						petSpeciesLength < 10 &&
-						petBreedLength < 10 &&
-						petColor < 10
-					) {
-						petInfo += `
-											<p><strong>Pet ${i} Name:</strong> ${petName}</p>
-											<p><strong>Age:</strong> ${formData.get(`pet_age${i === 1 ? '' : i}`)}</p>
-											<p><strong>Species:</strong> ${formData.get(`species${i === 1 ? '' : i}`)}</p>
-											<p><strong>Breed:</strong> ${formData.get(`breed${i === 1 ? '' : i}`)}</p>
-											<p><strong>Color:</strong> ${formData.get(`pet_color${i === 1 ? '' : i}`)}</p>
-											<p><strong>Gender:</strong> ${formData.get(`male-female${i === 1 ? '' : i}`)}</p>
-											<p><strong>Spayed/Neutered:</strong> ${formData.get(`spayed-neutered${i === 1 ? '' : i}`)}</p>
-											<br>
-										`;
+			for (const [label, key] of petFields) {
+				const value = formData.get(key);
+
+				if (typeof value === 'string') {
+					if (value.length < 10) {
+						petInfo += `<p><strong>${label}:</strong> ${value}</p>`;
 					} else {
-						return fail(400, { message: 'Pet input length too long' });
+						return fail(400, { message: 'Pet name, age, species, breed, or color is too long' });
 					}
-				} else {
-					return fail(400, { message: 'You must enter at least one pet ' });
 				}
 			}
 

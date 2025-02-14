@@ -50,7 +50,6 @@
 							type="text"
 							id="first_name"
 							name="first_name"
-							value={form?.first_name ?? ''}
 							required
 							class="w-full border-b-[1px] border-b-black outline-none"
 						/>
