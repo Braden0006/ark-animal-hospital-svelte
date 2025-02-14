@@ -4,25 +4,25 @@
 
 <div
 	class={modalSammieActive
-		? 'h-full w-full flex fixed left-0 top-0 justify-center items-center'
-		: 'hidden'}
+		? 'modal-container show-modal'
+		: 'modal-container'}
 >
-	<div class="flex flex-col h-[70%] w-[85%] bg-white rounded-4xl p-12 relative">
+	<div class="content-container">
 		<button onclick={toggleSammieModal} aria-label="Close modal">
-			<div class="absolute top-8 right-5">
-				<div class="h-2px w-24px bg-black rotate-45"></div>
-				<div class="h-2px w-24px bg-black -rotate-45 translate-y-[-2px]"></div>
+			<div class="button-container">
+				<div class="bar1"></div>
+				<div class="bar2"></div>
 			</div>
 		</button>
-		<div class="flex items-center">
+		<div class="image-container">
 			<enhanced:img
 				src="$lib/assets/sammie-ark-pic.webp"
 				alt="A portrait of a woman smiling"
-				class="rounded-full h-[7.5rem] w-[7.5rem] mb-6 object-cover mr-4"
+				class="image"
 			/>
-			<h3 class="text-2xl">Sammie</h3>
+			<h3 class="title">Sammie</h3>
 		</div>
-		<p class="text-[0.8rem] leading-6 overflow-auto">
+		<p class="description">
 			Sammie is the longest standing employee of Ark Animal Hospital, with 14 years of service to
 			our hospital. Sammie brings joy wherever she goes and helps to keep Ark Animal Hospital in tip
 			top shape with her exceptional cleaning skills. Sammie loves her role at Ark Animal Hospital
@@ -33,3 +33,78 @@
 		</p>
 	</div>
 </div>
+
+<style>
+	.modal-container {
+		position: fixed;
+		width: 100dvw;
+		height: 100dvh;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		display: none;
+		top: 0;
+		right: 0;
+	}
+
+	.show-modal {
+		display: flex;
+	}
+
+	.content-container {
+		display: flex;
+		flex-direction: column;
+		height: 70%;
+		width: 85%;
+		background-color: white;
+		border-radius: 2rem;
+		padding: 3rem;
+		position: relative;
+	}
+
+	.button-container {
+		position: absolute;
+		top: 2rem;
+		right: 1.25rem;
+	}
+
+	.bar1 {
+		height: 2px;
+		width: 24px;
+		background-color: black;
+		rotate: 45deg;
+		transform: translateY(2px);
+	}
+
+	.bar2 {
+		height: 2px;
+		width: 24px;
+		background-color: black;
+		rotate: -45deg;
+		transform: translateY(-2px);
+	}
+
+	.image-container {
+		display: flex;
+		align-items: center;
+	}
+
+	.image {
+		border-radius: 10rem;
+		height: 7.5rem;
+		width: 7.5rem;
+		margin-bottom: 1.5rem;
+		object-fit: cover;
+		margin-right: 1rem;
+	}
+
+	.title {
+		font-size: 1.5rem;
+	}
+
+	.description {
+		font-size: 0.8rem;
+		line-height: 1.5rem;
+		overflow: auto;
+	}
+</style>
