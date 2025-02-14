@@ -42,9 +42,7 @@
 	</div>
 
 	<div
-		class={menuActive
-			? 'fixed min-h-[100vh] min-w-[100vw] bg-dark-grey transition-all duration-[0.4s] ease-in-out top-0 py-24 px-8'
-			: 'fixed min-h-[100vh] min-w-[100vw] bg-dark-grey transition-all duration-[0.4s] ease-in-out top-[-100%]'}
+		class={menuActive ? 'navbar_mobile_dropdown_show' : 'navbar_mobile_dropdown_hidden'}
 		id="dropdown-menu"
 	>
 		<div class="w-90vw mx-auto text-white flex flex-col gap-6 font-bold text-2xl">
