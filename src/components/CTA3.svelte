@@ -5,12 +5,16 @@
 		</h2>
 
 		<div class="mt-4 flex gap-2 justify-center">
-			<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg cursor-pointer"
-				>Existing Client</button
-			>
-			<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg cursor-pointer"
-				>New Client</button
-			>
+			<a href="https://petportal.vet/arkanimalhospitalcasper" target="_blank">
+				<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg cursor-pointer">
+					Existing Client
+				</button>
+			</a>
+			<a href="#new-client">
+				<button class="bg-button-bg text-white text-xs py-3 px-4 rounded-lg cursor-pointer"
+					>New Client
+				</button>
+			</a>
 		</div>
 	</div>
 </section>

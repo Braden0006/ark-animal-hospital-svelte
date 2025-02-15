@@ -104,4 +104,15 @@
 		line-height: 1.5rem;
 		overflow: auto;
 	}
+
+	@media (width >= 64rem) {
+		.description {
+			font-size: 1rem;
+			line-height: 1.75rem;
+		}
+
+		.content-container {
+			width: 70%;
+		}
+	}
 </style>

@@ -1,14 +1,14 @@
-<section class="lg:h-dvh lg:flex lg:items-center" id="about">
-	<div class="@container w-90vw mx-auto py-12 lg:flex lg:gap-16">
+<section class="about-container" id="about">
+	<div class="content-container">
 		<enhanced:img
 			src="$lib/assets/ark-about-page.webp"
 			alt="The front of the outside of a business building"
-			class="rounded-3xl mb-6"
+			class="image"
 		/>
 
-		<div class="lg:flex lg:flex-col lg:justify-center">
-			<h2 class="text-[2rem] mb-8 font-bold">About us</h2>
-			<p class="leading-7">
+		<div class="text-container">
+			<h2 class="title">About us</h2>
+			<p class="para">
 				At Ark Animal Hospital we work to provide compassionate, high quality veterinary medicine
 				for our community. We recognize that animals are a gift from the Creator, and He has
 				designated us to care for the animals. Understanding this role, we appreciate the importance
@@ -18,3 +18,46 @@
 		</div>
 	</div>
 </section>
+
+<style>
+	.content-container {
+		width: 90vw;
+		margin-left: auto;
+		margin-right: auto;
+		padding: 3rem 0;
+	}
+
+	.image {
+		border-radius: 3rem;
+		margin-bottom: 1.5rem;
+	}
+
+	.title {
+		font-size: 2rem;
+		margin-bottom: 1rem;
+		font-weight: bold;
+	}
+
+	.para {
+		line-height: 2rem;
+	}
+
+	@media (width >= 64rem) {
+		.about-container {
+			display: flex;
+			align-items: center;
+			height: 100dvh;
+		}
+
+		.content-container {
+			display: flex;
+			gap: 4rem;
+		}
+
+		.text-container {
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+		}
+	}
+</style>

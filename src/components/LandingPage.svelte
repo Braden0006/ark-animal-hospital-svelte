@@ -80,5 +80,18 @@
 			display: flex;
 			gap: 4rem;
 		}
+
+		.title {
+			font-size: 2.5rem;
+			line-height: 3rem;
+		}
+
+		.para {
+			line-height: 1.75rem;
+		}
+
+		.button {
+			font-size: 0.8rem;
+		}
 	}
 </style>
