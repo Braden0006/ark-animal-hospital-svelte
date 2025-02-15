@@ -94,21 +94,29 @@ export const actions = {
 				['First Pet Species', 'species'],
 				['First Pet Breed', 'breed'],
 				['First Pet Color', 'pet_color'],
+				['Male or Female', 'male-female'],
+				['Spayed or Neutered', 'spayed-neutered'],
 				['Second Pet Name', 'pet_name2'],
 				['Second Pet Age', 'pet_age2'],
 				['Second Pet Species', 'species2'],
 				['Second Pet Breed', 'breed2'],
 				['Second Pet Color', 'pet_color2'],
+				['Male or Female', 'male-female2'],
+				['Spayed or Neutered', 'spayed-neutered2'],
 				['Third Pet Name', 'pet_name3'],
 				['Third Pet Age', 'pet_age3'],
 				['Third Pet Species', 'species3'],
 				['Third Pet Breed', 'breed3'],
 				['Third Pet Color', 'pet_color3'],
+				['Male or Female', 'male-female3'],
+				['Spayed or Neutered', 'spayed-neutered3'],
 				['Fourth Pet Name', 'pet_name4'],
 				['Fourth Pet Age', 'pet_age4'],
 				['Fourth Pet Species', 'species4'],
 				['Fourth Pet Breed', 'breed4'],
-				['Fourth Pet Color', 'pet_color4']
+				['Fourth Pet Color', 'pet_color4'],
+				['Male or Female', 'male-female4'],
+				['Spayed or Neutered', 'spayed-neutered4']
 			];
 
 			for (const [label, key] of petFields) {
