@@ -27,7 +27,7 @@
 		<div>
 			<a href="/" aria-label="Go back to home page">
 				<svg
-					class="h-16 w-16 ml-[-12px] mb-8"
+					class="svg-icon"
 					aria-hidden="true"
 					width="85"
 					height="73"
@@ -657,7 +657,18 @@
 </main>
 
 <style>
+	a {
+		cursor: auto;
+	}
+
 	.checkbox {
 		margin-top: 1rem;
+	}
+
+	.svg-icon {
+		cursor: pointer;
+		height: 4rem;
+		width: 4rem;
+		margin-left: -12px;
 	}
 </style>

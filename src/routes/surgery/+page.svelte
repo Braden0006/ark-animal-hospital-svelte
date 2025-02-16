@@ -3,9 +3,9 @@
 >
 	<div class="fixed h-[inherit] w-[inherit] bg-black opacity-80"></div>
 	<div class="@container w-90vw mx-auto relative pt-4 pb-8 z-10">
-		<a href="/">
+		<a href="/" aria-label="Go back to home page">
 			<svg
-				class="h-16 w-16 ml-[-12px]"
+				class="svg-icon"
 				viewBox="0 0 103 91"
 				fill="none"
 				xmlns="http://www.w3.org/2000/svg"
@@ -47,3 +47,16 @@
 		</p>
 	</div>
 </main>
+
+<style>
+	a {
+		cursor: auto;
+	}
+
+	.svg-icon {
+		cursor: pointer;
+		height: 4rem;
+		width: 4rem;
+		margin-left: -12px;
+	}
+</style>

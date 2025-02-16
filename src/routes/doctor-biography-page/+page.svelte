@@ -1,8 +1,8 @@
 <main>
-	<div class="@container w-90vw mx-auto relative pt-4 pb-8 z-10">
+	<div class="content-container">
 		<a href="/" aria-label="Go back to home page">
 			<svg
-				class="h-16 w-16 ml-[-12px]"
+				class="svg-icon"
 				aria-hidden="true"
 				width="85"
 				height="73"
@@ -21,8 +21,8 @@
 				</g>
 			</svg>
 		</a>
-		<h2 class="font-bold text-[2rem] my-4">Family</h2>
-		<p class="text-[1.1rem] leading-7 mb-8">
+		<h2 class="title">Family</h2>
+		<p class="para">
 			In his spare time, Dr. Thorne enjoys spending time with his family: vacationing, camping,
 			hiking, ice skating, bowling, and swimming. Scott and his wife, Christine, are blessed to have
 			three beautiful daughters, Madeline Kayo (2005), Katie Grace (2010), and Sydney Ryan (2012).
@@ -33,8 +33,8 @@
 			cats, Jack, Mitty and Hobbes.
 		</p>
 
-		<h2 class="font-bold text-[2rem] my-4">Experience</h2>
-		<p class="text-[1.1rem] my-4">
+		<h2 class="title">Experience</h2>
+		<p class="para">
 			For over 20 years of veterinary practice, Dr. Thorne has had the opportunity and privilege to
 			work at a few different multi-doctor small animal veterinary hospitals in Pennsylvania and
 			Casper, gaining and developing a broad base of experience. Those experiences include routine
@@ -45,3 +45,37 @@
 		</p>
 	</div>
 </main>
+
+<style>
+	a {
+		cursor: auto; 
+	}
+	.content-container {
+		width: 90vw;
+		margin-right: auto;
+		margin-left: auto;
+		position: relative;
+		padding-top: 1rem;
+		padding-bottom: 2rem;
+		z-index: 10;
+	}
+
+	.svg-icon {
+		cursor: pointer;
+		height: 4rem;
+		width: 4rem;
+		margin-left: -12px;
+	}
+
+	.title {
+		font-weight: bold;
+		margin: 1rem 0;
+		font-size: 2rem;
+	}
+
+	.para {
+		font-size: 1.1rem;
+		line-height: 1.75rem;
+		margin-bottom: 2rem;
+	}
+</style>

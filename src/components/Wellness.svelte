@@ -8,7 +8,7 @@
 	<div class="flex justify-between items-center">
 		<a href="/wellness-checkup" aria-label="Go back to home">
 			<svg
-				class="h-9"
+				class="svg-icon"
 				aria-hidden="true"
 				viewBox="0 0 32 32"
 				fill="none"
@@ -69,10 +69,19 @@
 </div>
 
 <style>
+	a {
+		cursor: auto;
+	}
+
 	.content-container {
 		display: grid;
 		background-color: black;
 		padding: 2rem;
 		border-radius: 1rem;
+	}
+
+	.svg-icon {
+		cursor: pointer;
+		height: 2.25rem;
 	}
 </style>
