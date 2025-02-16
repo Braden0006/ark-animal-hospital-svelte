@@ -217,6 +217,7 @@
 		height: 9rem;
 		object-fit: cover;
 		border-radius: 100%;
+		cursor: pointer;
 	}
 
 	.modal-title {

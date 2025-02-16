@@ -11,15 +11,15 @@
 			CCD2C_G_G_BR-LF-General-Restructure_AQ_EVG_EVG&utm_content=carecredit&sitecode=HDLSGOIGBN&gad_
 			source=1&gclid=Cj0KCQiAyc67BhDSARIsAM95Qzt8IaVnd2kqYdMt1t4_qmouQcDKVYu7lPE9NVajrDWbwXuXThjIq_AaAtEHEALw_
 			wcB&gclsrc=aw.ds" target="_blank">
-			<button class="button"
-				>CareCredit</button
-			>
+			<button class="button">
+				CareCredit
+			</button>
 		</a>
 
 			<a href="https://scratchpay.com/" target="_blank">
-				<button class="button"
-					>Scratchpay</button
-				>
+				<button class="button">
+					Scratchpay
+				</button>
 			</a>
 		</div>
 	</div>

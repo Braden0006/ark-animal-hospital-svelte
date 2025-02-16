@@ -63,6 +63,7 @@
 		position: absolute;
 		top: 2rem;
 		right: 1.25rem;
+		cursor: pointer;
 	}
 
 	.bar1 {
