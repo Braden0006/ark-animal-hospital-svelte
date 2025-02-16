@@ -1,4 +1,4 @@
-<div class="bg-black px-8 py-8 rounded-2xl">
+<div class="content-container">
 	<h3 class="text-2xl mb-4 text-white">Pet Boarding</h3>
 	<p class="text-white mb-12">
 		When you are not at home for an extended period of time and need lodging for your pet, we can
@@ -45,3 +45,12 @@
 		</svg>
 	</div>
 </div>
+
+<style>
+	.content-container {
+		display: grid;
+		background-color: black;
+		padding: 2rem;
+		border-radius: 1rem;
+	}
+</style>

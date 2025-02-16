@@ -1,4 +1,4 @@
-<div class="bg-black px-8 py-8 rounded-2xl">
+<div class="content-container">
 	<h3 class="text-2xl mb-4 text-white">Illness and Urgent Care</h3>
 	<p class="text-white mb-12">
 		From time to time our pets become ill or injured and require medical care. These conditions are
@@ -25,12 +25,12 @@
 
 		<svg
 			class="h-11"
-			viewbox="0 0 128 128"
+			viewBox="0 0 128 128"
 			xmlns="http://www.w3.org/2000/svg"
 			xmlns:xlink="http://www.w3.org/1999/xlink"
 			aria-hidden="true"
 			role="img"
-			preserveaspectratio="xmidymid meet"
+			preserveAspectRatio="xMidYMid meet"
 			><path
 				d="m60.55 98.3c-16.79 4.83-26.01-18.83-29.53-27.27c24 54.17 5.69 42.41 7.04 30s16.6-11.17 16.6-11.17"
 				fill="none"
@@ -97,3 +97,12 @@
 		>
 	</div>
 </div>
+
+<style>
+	.content-container {
+		display: grid;
+		background-color: black;
+		padding: 2rem;
+		border-radius: 1rem;
+	}
+</style>

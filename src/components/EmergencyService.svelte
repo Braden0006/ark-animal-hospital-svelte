@@ -1,4 +1,4 @@
-<div class="bg-black px-8 py-8 rounded-2xl">
+<div class="content-container bg-black px-8 py-8 rounded-2xl">
 	<h3 class="text-2xl mb-4 text-white">Emergency Services</h3>
 	<p class="text-white mb-12">
 		Emergency veterinary care is immediate medical treatment for pets that have serious or
@@ -72,3 +72,12 @@
 		</svg>
 	</div>
 </div>
+
+<style>
+	.content-container {
+		display: grid;
+		background-color: black;
+		padding: 2rem;
+		border-radius: 1rem;
+	}
+</style>

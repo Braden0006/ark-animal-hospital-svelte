@@ -1,4 +1,4 @@
-<div class="bg-black px-8 py-8 rounded-2xl">
+<div class="content-container">
 	<h3 class="text-2xl mb-4 text-white">Surgery</h3>
 	<p class="text-white mb-12">
 		Experienced, compassionate surgical care for your pet’s health and safety
@@ -54,3 +54,12 @@
 		>
 	</div>
 </div>
+
+<style>
+	.content-container {
+		display: grid;
+		background-color: black;
+		padding: 2rem;
+		border-radius: 1rem;
+	}
+</style>

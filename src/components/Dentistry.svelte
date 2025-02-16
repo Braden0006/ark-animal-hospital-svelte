@@ -1,4 +1,4 @@
-<div class="bg-black px-8 py-8 rounded-2xl">
+<div class="content-container">
 	<h3 class="text-2xl mb-4 text-white">Pet Dentistry</h3>
 	<p class="text-white mb-12">
 		As our beloved pets age, dental disease can become a developing and chronic health concern. We
@@ -63,3 +63,12 @@
 		</svg>
 	</div>
 </div>
+
+<style>
+	.content-container {
+		display: grid;
+		background-color: black;
+		padding: 2rem;
+		border-radius: 1rem;
+	}
+</style>
