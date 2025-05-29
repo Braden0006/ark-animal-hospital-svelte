@@ -63,7 +63,7 @@ export const actions = {
 			} else if (
 				name.length > 10 ||
 				subject.length > 10 ||
-				email.length > 15 ||
+				email.length > 25 ||
 				body.length > 250
 			) {
 				return fail(400, { message: 'Input fields are too long' });
