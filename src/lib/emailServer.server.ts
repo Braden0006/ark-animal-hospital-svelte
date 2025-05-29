@@ -9,7 +9,7 @@ const transporter = nodemailer.createTransport({
 		secure: false,
 		auth: {
 			user: process.env.SMTP_USERNAME,
-			pass: process.env.SMTP_PASS,
+			pass: process.env.SMTP_KEY_PASS,
 	},
 });
 
