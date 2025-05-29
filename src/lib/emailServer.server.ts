@@ -1,15 +1,14 @@
-const brevoAPI = import.meta.env.VITE_BREVO_API;
+import { SMTP_USERNAME, SMTP_PASS } from '$env/static/private';
 
 import nodemailer from 'nodemailer';
-import brevoTransport from 'nodemailer-brevo-transport';
 
 const transporter = nodemailer.createTransport({
 		host: 'smtp-relay.brevo.com',
 		port: 587,
 		secure: false,
 		auth: {
-			user: process.env.SMTP_USERNAME,
-			pass: process.env.SMTP_KEY_PASS,
+			user: SMTP_USERNAME,
+			pass: SMTP_PASS,
 	},
 });
 
