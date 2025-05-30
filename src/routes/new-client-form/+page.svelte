@@ -131,7 +131,7 @@
 					</div>
 				</div>
 
-				<div class="flex flex-col gap-4 mb-16 lg:flex-row">
+				<div class="flex flex-col mb-16 lg:flex-row">
 					<label class="new_client_label" for="physical_address">Physical Address</label>
 					<input
 						type="text"
@@ -184,12 +184,12 @@
 
 					<div class="new_client_radio_container lg:flex lg:gap-4">
 						<div class="new_client_input_radio lg:flex lg:flex-col">
-							<label class="new_client_label" for="mailing_address_yes">Yes</label>
+							<label class="new_client_label_radio" for="mailing_address_yes">Yes</label>
 							<input type="radio" id="mailing_address_yes" name="yes-no" value="Yes" />
 						</div>
 
 						<div class="new_client_input_radio lg:flex lg:flex-col">
-							<label class="new_client_label" for="mailing_address_no">No</label>
+							<label class="new_client_label_radio" for="mailing_address_no">No</label>
 							<input type="radio" id="mailing_address_no" name="yes-no" value="No" />
 						</div>
 					</div>
@@ -377,24 +377,24 @@
 					</div>
 
 					<h3 class="text-[1.15rem] font-bold my-4">Sex:</h3>
-					<div class="flex gap-4">
+					<div class="animal-sex-container">
 						<div class="new_client_pet_input">
-							<label class="new_client_label" for="male">Male</label>
+							<label class="new_client_label-sex-radio" for="male">Male</label>
 							<input type="radio" id="male" name="male-female" value="Male" />
 						</div>
 
 						<div class="new_client_pet_input">
-							<label class="new_client_label" for="female">Female</label>
+							<label class="new_client_label-sex-radio" for="female">Female</label>
 							<input type="radio" id="female" name="male-female" value="Female" />
 						</div>
 
 						<div class="new_client_pet_input">
-							<label class="new_client_label" for="spayed">Spayed</label>
+							<label class="new_client_label-sex-radio" for="spayed">Spayed</label>
 							<input type="radio" id="spayed" name="spayed-neutered" value="Spayed" />
 						</div>
 
 						<div class="new_client_pet_input">
-							<label class="new_client_label" for="neutered">Neutered</label>
+							<label class="new_client_label-sex-radio" for="neutered">Neutered</label>
 							<input type="radio" id="neutered" name="spayed-neutered" value="Neutered" />
 						</div>
 					</div>
@@ -454,24 +454,24 @@
 					</div>
 
 					<h3 class="text-[1.15rem] font-bold my-4">Sex:</h3>
-					<div class="flex gap-4">
+					<div class="animal-sex-container">
 						<div class="new_client_pet_input">
-							<label class="new_client_label" for="male2">Male</label>
+							<label class="new_client_label-sex-radio" for="male2">Male</label>
 							<input type="radio" id="male2" name="male-female2" value="Male" />
 						</div>
 
 						<div class="new_client_pet_input">
-							<label class="new_client_label" for="female2">Female</label>
+							<label class="new_client_label-sex-radio" for="female2">Female</label>
 							<input type="radio" id="female2" name="male-female2" value="Female" />
 						</div>
 
 						<div class="new_client_pet_input">
-							<label class="new_client_label" for="spayed2">Spayed</label>
+							<label class="new_client_label-sex-radio" for="spayed2">Spayed</label>
 							<input type="radio" id="spayed2" name="spayed-neutered2" value="Spayed" />
 						</div>
 
 						<div class="new_client_pet_input">
-							<label class="new_client_label" for="neutered2">Neutered</label>
+							<label class="new_client_label-sex-radio" for="neutered2">Neutered</label>
 							<input type="radio" id="neutered2" name="spayed-neutered2" value="Neutered" />
 						</div>
 					</div>
@@ -531,24 +531,24 @@
 					</div>
 
 					<h3 class="text-[1.15rem] font-bold my-4">Sex:</h3>
-					<div class="flex gap-4">
+					<div class="animal-sex-container">
 						<div class="new_client_pet_input">
-							<label class="new_client_label" for="male3">Male</label>
+							<label class="new_client_label-sex-radio" for="male3">Male</label>
 							<input type="radio" id="male3" name="male-female3" value="Male" />
 						</div>
 
 						<div class="new_client_pet_input">
-							<label class="new_client_label" for="female3">Female</label>
+							<label class="new_client_label-sex-radio" for="female3">Female</label>
 							<input type="radio" id="female3" name="male-female3" value="Female" />
 						</div>
 
 						<div class="new_client_pet_input">
-							<label class="new_client_label" for="spayed3">Spayed</label>
+							<label class="new_client_label-sex-radio" for="spayed3">Spayed</label>
 							<input type="radio" id="spayed3" name="spayed-neutered3" value="Spayed" />
 						</div>
 
 						<div class="new_client_pet_input">
-							<label class="new_client_label" for="neutered3">Neutered</label>
+							<label class="new_client_label-sex-radio" for="neutered3">Neutered</label>
 							<input type="radio" id="neutered3" name="spayed-neutered3" value="Neutered" />
 						</div>
 					</div>
@@ -608,24 +608,24 @@
 					</div>
 
 					<h3 class="text-[1.15rem] font-bold my-4">Sex:</h3>
-					<div class="flex gap-4">
+					<div class="animal-sex-container">
 						<div class="new_client_pet_input">
-							<label class="new_client_label" for="male4">Male</label>
+							<label class="new_client_label-sex-radio" for="male4">Male</label>
 							<input type="radio" id="male4" name="male-female4" value="Male" />
 						</div>
 
 						<div class="new_client_pet_input">
-							<label class="new_client_label" for="female4">Female</label>
+							<label class="new_client_label-sex-radio" for="female4">Female</label>
 							<input type="radio" id="female4" name="male-female4" value="Female" />
 						</div>
 
 						<div class="new_client_pet_input">
-							<label class="new_client_label" for="spayed4">Spayed</label>
+							<label class="new_client_label-sex-radio" for="spayed4">Spayed</label>
 							<input type="radio" id="spayed4" name="spayed-neutered4" value="Spayed" />
 						</div>
 
 						<div class="new_client_pet_input">
-							<label class="new_client_label" for="neutered4">Neutered</label>
+							<label class="new_client_label-sex-radio" for="neutered4">Neutered</label>
 							<input type="radio" id="neutered4" name="spayed-neutered4" value="Neutered" />
 						</div>
 					</div>
@@ -661,6 +661,10 @@
 		cursor: auto;
 	}
 
+	.new_client_label {
+			margin-right: 0.5rem;
+	}
+
 	.checkbox {
 		margin-top: 1rem;
 	}
@@ -670,5 +674,10 @@
 		height: 4rem;
 		width: 4rem;
 		margin-left: -12px;
+	}
+
+	.animal-sex-container {
+			display: flex;
+			gap: 1.5rem;
 	}
 </style>
