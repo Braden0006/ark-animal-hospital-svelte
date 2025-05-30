@@ -69,7 +69,7 @@ export const actions = {
 				return fail(400, { message: 'Input fields are too long' });
 			} else {
 				const message = {
-					from: SMTP_USERNAME,
+					from: "bradenwhitch@gmail.com",
 					to: EMAIL,
 					subject: subject,
 					text: body,
