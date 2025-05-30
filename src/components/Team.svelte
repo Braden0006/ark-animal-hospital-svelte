@@ -15,28 +15,8 @@
 	let modalPrestonActive: boolean = false;
 	let modalChristineActive: boolean = false;
 
-	function toggleSammieModal() {
-		modalSammieActive = !modalSammieActive;
-	}
-
-	function toggleSamModal() {
-		modalSamActive = !modalSamActive;
-	}
-
 	function toggleAndrewModal() {
 		modalAndrewActive = !modalAndrewActive;
-	}
-
-	function toggleAllisonModal() {
-		modalAllisonActive = !modalAllisonActive;
-	}
-
-	function toggleRachaelModal() {
-		modalRachaelActive = !modalRachaelActive;
-	}
-
-	function togglePrestonModal() {
-		modalPrestonActive = !modalPrestonActive;
 	}
 
 	function toggleChristineModal() {
@@ -49,12 +29,7 @@
 		<h2 class="title">Our Team</h2>
 
 		<div
-			class={modalSammieActive ||
-			modalSamActive ||
-			modalAndrewActive ||
-			modalAllisonActive ||
-			modalPrestonActive ||
-			modalRachaelActive ||
+			class={modalAndrewActive ||
 			modalChristineActive
 				? 'modal-background show'
 				: 'modal-background'}
@@ -62,85 +37,6 @@
 
 		<div class="modal-container">
 			<div class="modal-container-top-row">
-				<div class="modal">
-					<button on:click={toggleSammieModal} aria-label="Open sammies' modal">
-						<enhanced:img
-							src="$lib/assets/sammie-ark-pic.webp"
-							alt="Portrait photo of a woman smiling"
-							class="modal-image"
-						/>
-					</button>
-					<h3 class="modal-title">Sammie</h3>
-					<p class="modal-description">Custodian and cheer bringer</p>
-				</div>
-				<SammieModal {modalSammieActive} {toggleSammieModal} />
-
-				<div class="modal">
-					<button on:click={toggleSamModal} aria-label="Open sams' modal">
-						<enhanced:img
-							src="$lib/assets/sam-ark-pic.webp"
-							alt="Portrait photo of a woman smiling with a dog"
-							class="modal-image"
-						/>
-					</button>
-					<h3 class="modal-title">Sam</h3>
-					<p class="modal-description">Veterinary Assistant</p>
-				</div>
-				<SamModal {modalSamActive} {toggleSamModal} />
-
-				<div class="modal">
-					<button on:click={toggleAndrewModal} aria-label="Open andrews' modal">
-						<enhanced:img
-							src="$lib/assets/andrew-ark-pic.webp"
-							alt="Portrait photo of a woman smiling"
-							class="modal-image"
-						/>
-					</button>
-					<h3 class="modal-title">Andrew</h3>
-					<p class="modal-description">Hospital Manager / Head Veterinary Technician</p>
-				</div>
-				<AndrewModal {modalAndrewActive} {toggleAndrewModal} />
-
-				<div class="modal">
-					<button on:click={toggleAllisonModal} aria-label="Open allisons' modal">
-						<enhanced:img
-							src="$lib/assets/Allison-Ark-photo.webp"
-							alt="Portrait photo of a woman smiling"
-							class="modal-image"
-						/>
-					</button>
-					<h3 class="modal-title">Allison</h3>
-					<p class="modal-description">Receptionist and Veterinary Assistant</p>
-				</div>
-				<AllisonModal {modalAllisonActive} {toggleAllisonModal} />
-			</div>
-
-			<div class="modal-container-bottom-row">
-				<div class="modal">
-					<button on:click={toggleRachaelModal} aria-label="Open Rachaels' modal">
-						<enhanced:img
-							src="$lib/assets/rachael-ark-pic-2.webp"
-							alt="Portrait photo of a woman smiling"
-							class="modal-image"
-						/>
-					</button>
-					<h3 class="modal-title">Rachael</h3>
-					<p class="modal-description">Receptionist and Veterinary Assistant</p>
-				</div>
-				<RachaelModal {modalRachaelActive} {toggleRachaelModal} />
-
-				<div class="modal">
-					<button on:click={togglePrestonModal} aria-label="Open prestons' modal">
-						<enhanced:img
-							src="$lib/assets/preston-ark-pic-2.webp"
-							alt="Portrait photo of a woman smiling"
-							class="modal-image h-36 w-36 object-cover rounded-full"
-						/>
-					</button>
-					<h3 class="modal-title">Preston</h3>
-					<p class="modal-description">Veterinary Assistant</p>
-				</div>
-				<PrestonModal {modalPrestonActive} {togglePrestonModal} />
 
 				<div class="modal">
 					<button on:click={toggleChristineModal} aria-label="Open christines' modal">
@@ -154,6 +50,19 @@
 					<p class="modal-description">Business Manager and Co-Owner</p>
 				</div>
 				<ChristineModal {modalChristineActive} {toggleChristineModal} />
+
+				<div class="modal">
+					<button on:click={toggleAndrewModal} aria-label="Open andrews' modal">
+						<enhanced:img
+							src="$lib/assets/andrew-ark-pic.webp"
+							alt="Portrait photo of a woman smiling"
+							class="modal-image"
+						/>
+					</button>
+					<h3 class="modal-title">Andrew</h3>
+					<p class="modal-description">Hospital Manager / Head Veterinary Technician</p>
+				</div>
+				<AndrewModal {modalAndrewActive} {toggleAndrewModal} />
 			</div>
 		</div>
 	</div>
