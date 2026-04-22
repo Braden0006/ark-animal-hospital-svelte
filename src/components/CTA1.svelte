@@ -1,3 +1,6 @@
+<script>
+</script>
+
 <section class="section-container" id="finance">
 	<div class="content-container">
 		<h2 class="title">Need help paying a bill?</h2>
@@ -7,14 +10,11 @@
 		</p>
 
 		<div class="button-container">
-			<a href="https://www.carecredit.com/?utm_source=SA360&utm_medium=paidsearch&utm_campaign=SR_HW_
-			CCD2C_G_G_BR-LF-General-Restructure_AQ_EVG_EVG&utm_content=carecredit&sitecode=HDLSGOIGBN&gad_
-			source=1&gclid=Cj0KCQiAyc67BhDSARIsAM95Qzt8IaVnd2kqYdMt1t4_qmouQcDKVYu7lPE9NVajrDWbwXuXThjIq_AaAtEHEALw_
-			wcB&gclsrc=aw.ds" target="_blank">
-			<button class="button">
-				CareCredit
-			</button>
-		</a>
+			<a href="https://www.carecredit.com/go/634BDV/?dtc=DS9X&sitecode=CCLBADS9X" target="_blank">
+				<button class="button">
+					CareCredit
+				</button>
+			</a>
 
 			<a href="https://scratchpay.com/" target="_blank">
 				<button class="button">
