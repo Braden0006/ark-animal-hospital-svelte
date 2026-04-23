@@ -76,7 +76,7 @@ export const actions = {
 				const value = formData.get(key);
 
 				if (value && typeof value === 'string') {
-					if (value.length < 15) {
+					if (value.length < 45) {
 						clientInfo += `<p><strong>${label}:</strong> ${value}</p>`;
 					} else {
 						return fail(400, {
