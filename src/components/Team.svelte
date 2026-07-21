@@ -1,18 +1,8 @@
 <script lang="ts">
 	import AndrewModal from './AndrewModal.svelte';
-	import SamModal from './SamModal.svelte';
-	import SammieModal from './SammieModal.svelte';
-	import AllisonModal from './AllisonModal.svelte';
-	import RachaelModal from './RachaelModal.svelte';
-	import PrestonModal from './PrestonModal.svelte';
 	import ChristineModal from './ChristineModal.svelte';
 
-	let modalSammieActive: boolean = false;
-	let modalSamActive: boolean = false;
 	let modalAndrewActive: boolean = false;
-	let modalAllisonActive: boolean = false;
-	let modalRachaelActive: boolean = false;
-	let modalPrestonActive: boolean = false;
 	let modalChristineActive: boolean = false;
 
 	function toggleAndrewModal() {
@@ -109,12 +99,6 @@
 		gap: 3rem;
 	}
 
-	.modal-container-bottom-row {
-		display: flex;
-		flex-direction: column;
-		gap: 3rem;
-	}
-
 	.modal {
 		display: flex;
 		flex-direction: column;
@@ -154,12 +138,6 @@
 
 		.modal-container-top-row {
 			flex-direction: row;
-		}
-
-		.modal-container-bottom-row {
-			flex-direction: row;
-			justify-content: center;
-			gap: 4rem;
 		}
 
 		.modal {
