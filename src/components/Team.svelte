@@ -1,13 +1,7 @@
 <script lang="ts">
-	import AndrewModal from './AndrewModal.svelte';
 	import ChristineModal from './ChristineModal.svelte';
 
-	let modalAndrewActive: boolean = false;
 	let modalChristineActive: boolean = false;
-
-	function toggleAndrewModal() {
-		modalAndrewActive = !modalAndrewActive;
-	}
 
 	function toggleChristineModal() {
 		modalChristineActive = !modalChristineActive;
@@ -19,8 +13,7 @@
 		<h2 class="title">Our Team</h2>
 
 		<div
-			class={modalAndrewActive ||
-			modalChristineActive
+			class={modalChristineActive
 				? 'modal-background show'
 				: 'modal-background'}
 		></div>
@@ -40,19 +33,6 @@
 					<p class="modal-description">Business Manager and Co-Owner</p>
 				</div>
 				<ChristineModal {modalChristineActive} {toggleChristineModal} />
-
-				<div class="modal">
-					<button on:click={toggleAndrewModal} aria-label="Open andrews' modal">
-						<enhanced:img
-							src="$lib/assets/andrew-ark-pic.webp"
-							alt="Portrait photo of a woman smiling"
-							class="modal-image"
-						/>
-					</button>
-					<h3 class="modal-title">Andrew</h3>
-					<p class="modal-description">Hospital Manager / Head Veterinary Technician</p>
-				</div>
-				<AndrewModal {modalAndrewActive} {toggleAndrewModal} />
 			</div>
 		</div>
 	</div>
