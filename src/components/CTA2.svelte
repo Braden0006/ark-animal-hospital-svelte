@@ -8,7 +8,9 @@
 		</p>
 
 		<div class="button-container">
-			<a href="$lib/downloadable/Ark%20Animal%20Hospita%20-%20New%20Client.docx" download>
+			<a href="/ark_animal_hospital_new_client.docx"
+				 download="ark-animal-hospital-new-client-form.docx"
+			>
 				<button class="button">Download Form</button
 				>
 			</a>
