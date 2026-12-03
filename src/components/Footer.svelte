@@ -1,26 +1,31 @@
+<script>
+	import rabbitImage from '$lib/assets/blue-rabbit-logo.webp';
+	import companyLogo from '$lib/assets/Ark-Animal-Hospital-logo.webp';
+	import facebookLogo from '$lib/assets/facebook.webp';
+</script>
+
 <section>
 	<div class="@container w-90vw mx-auto py-12 flex justify-between">
 		<div class="flex gap-6 items-start">
 			<div class="flex flex-col items-center gap-2">
-				<enhanced:img
-					src="$lib/assets/Ark-Animal-Hospital-logo.webp"
-					alt="Image of a company logo"
+				<img
+					src={companyLogo}
+					alt="A company logo"
 					class="h-10 w-10 rounded-full"
 				/>
-
 				<a
 					href="https://www.facebook.com/ArkAnimalHopsitalCasperWyoming/"
 					aria-label="Button that directs you to the Ark Animal Hospital Facebook page"
 				>
-					<enhanced:img src="$lib/assets/facebook.webp" alt="Facebook logo" class="h-6 w-6" />
+					<img src={facebookLogo} alt="Facebook logo" class="h-6 w-6" />
 				</a>
 
 				<a
 					href="https://arkanimalhospital.bluerabbitrx.com/"
 					aria-label="Button that directs you to the Blue Rabbit Rx website"
 				>
-					<enhanced:img
-						src="$lib/assets/blue-rabbit-logo.webp"
+					<img
+						src={rabbitImage}
 						alt="Logo of a blue rabbit"
 						class="h-6 w-6"
 					/>
